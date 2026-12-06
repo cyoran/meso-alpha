@@ -1,0 +1,35 @@
+{
+    "dataset_name":"ERA5",
+    "num_workers":2,
+    "threads_per_worker":1,
+    "memory_limit":1,
+    "input_dataset":{
+        "dataset_1":{
+            "name":"UHI-13DEC2018-pressure.nc",
+            "vertical_coord":"pressure",
+            "variables":{
+                "u_wind":["u", "m/s"],
+                "v_wind":["v", "m/s"],
+                "air_temp":["t", "K"],
+                "spechumd":["q", "kg/kg"],
+                "geopotential":["z", "m2/s2"]
+            }
+        },
+        "dataset_2":{
+            "name":"UHI-13DEC2018-surface.nc",
+            "vertical_coord":"surface",
+            "variables":{
+                "u_wind":["10u", "m/s"],
+                "v_wind":["10v", "m/s"],
+                "air_temp":["2t", "K"],
+                "air_dwpt":["2d", "K"],
+                "geopotential":["z", "m2/s2"],
+                "sfc_press":["sp", "Pa"]
+            }
+        }
+    },
+    "output_dataset":{
+
+    },
+    "output_dir":"/home/yoran/Documents/meso-alpha"
+}
